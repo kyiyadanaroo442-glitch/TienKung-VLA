@@ -1,0 +1,22 @@
+
+{
+    "joint_min": [-2.96, -3.4, -2.96, -2.61, -2.9671, -1.3, -1.04, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "joint_max": [2.96, 0.2618, 2.96, 0.261, 2.9671, 1.65, 0.785, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+    "max_step": [],
+    "max_tracking_error": [],
+    "state_scale": [],
+    "state_offset": [],
+    "action_scale": [],
+    "action_offset": [],
+    "arm_speed": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5],
+    "arm_current": [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0],
+    "hand_transform": "legacy_inspire",
+    "hand_error_field": "data",
+    "allowed_other_hand_publishers": [],
+    "feedback_max_age_s": null,
+    "fault_max_age_s": null,
+    "watchdog_s": null,
+    "procedure_timeout_s": null,
+    "stop_argv": [],
+    "retreat_argv": []
+}

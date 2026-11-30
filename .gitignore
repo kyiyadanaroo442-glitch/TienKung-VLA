@@ -221,3 +221,61 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python environments and cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dataset files
+*.h5
+*.hdf5
+*.parquet
+datasets/
+
+# Model weights
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Generated experiment outputs
+outputs/
+wandb/
+sim_trials/
+batch_trials/
+*.log
+*.etli
+
+# Generated videos
+*.mp4
+*.avi
+
+# Backups
+*.bak
+*.backup
+*.backup_*
+*.tmp
+*.swp
+
+# Vendor binary packages
+*.deb
+
+# Operating system
+.DS_Store
+Thumbs.db

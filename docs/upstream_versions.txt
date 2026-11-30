@@ -1,0 +1,16 @@
+=== TienKung-IL-LAB ===
+origin	https://github.com/liuqingxiang2020/TienKung-IL-LAB.git (fetch)
+origin	https://github.com/liuqingxiang2020/TienKung-IL-LAB.git (push)
+isaac6-migration
+14923ac4210a4bd8a18f8f84a64bd70618ab1a4b
+
+=== Submodule versions ===
+ b6d5bc7880efd32819ecf68b88680af5348270cf ubt_IL/lerobot (v0.5.1-116-gb6d5bc78)
+
+=== LeRobot ===
+origin	https://github.com/LQX-Code-SH/lerobot.git (fetch)
+origin	https://github.com/LQX-Code-SH/lerobot.git (push)
+b6d5bc7880efd32819ecf68b88680af5348270cf
+
+=== Modified LeRobot files ===
+M	src/lerobot/rollout/strategies/base.py

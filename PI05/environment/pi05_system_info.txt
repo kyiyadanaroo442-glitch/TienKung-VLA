@@ -1,0 +1,35 @@
+Python 3.12.16
+Mon Nov 30 12:15:07 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5090        Off |   00000000:01:00.0  On |                  N/A |
+|  0%   40C    P8              6W /  575W |    2431MiB /  32607MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          146021      G   /usr/lib/xorg/Xorg                      643MiB |
+|    0   N/A  N/A          146174    C+G   ...c/gnome-remote-desktop-daemon        662MiB |
+|    0   N/A  N/A          146239      G   /usr/bin/gnome-shell                     53MiB |
+|    0   N/A  N/A          146766      G   ...exec/xdg-desktop-portal-gnome          8MiB |
+|    0   N/A  N/A          147023      G   ...bin/snapd-desktop-integration         10MiB |
+|    0   N/A  N/A          174829      G   .../8863/usr/lib/firefox/firefox        107MiB |
+|    0   N/A  N/A          235242      G   ...rack-uuid=3190708988185955192        139MiB |
+|    0   N/A  N/A         1128153      G   /usr/bin/gnome-shell                     52MiB |
+|    0   N/A  N/A         1128658      G   /usr/bin/Xwayland                        11MiB |
+|    0   N/A  N/A         1129148    C+G   ...bin/snapd-desktop-integration         11MiB |
+|    0   N/A  N/A         1256786      G   /usr/bin/nautilus                        25MiB |
+|    0   N/A  N/A         3170967    C+G   ...c/gnome-remote-desktop-daemon        504MiB |
++-----------------------------------------------------------------------------------------+
+PyTorch: 2.15.0+cu132
+CUDA: 13.2
+LeRobot: 0.7.0

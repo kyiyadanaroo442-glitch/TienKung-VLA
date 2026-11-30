@@ -1,0 +1,16 @@
+=== Checkpoint location ===
+/home/rric/YadanarModel/tienkung_runs/pi05_apple_baseline/checkpoints/005000/pretrained_model
+
+=== Checkpoint size ===
+8.8G	.
+
+=== Required checkpoint files ===
+./config.json
+./model.safetensors
+./policy_postprocessor.json
+./policy_postprocessor_step_0_unnormalizer_processor.safetensors
+./policy_preprocessor.json
+./policy_preprocessor_step_3_normalizer_processor.safetensors
+./tokenizer/tokenizer_config.json
+./tokenizer/tokenizer.json
+./train_config.json
